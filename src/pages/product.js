@@ -1,10 +1,25 @@
 export function Product(){
    document.querySelector('#app').innerHTML = `
-<h1 class="text-3xl font-bold">โปรไฟล์</h1>
-<p class="mt-2">ชื่อ: [ชื่อนักศึกษา]</p>
-<p>สาขา: เทคโนโลยีสารสนเทศ</p>
-<a href="/" class="mt-6 inline-block underline">
-← กลับหน้าแรก
-</a>
-`
+   <div class="min-h-screen flex flex-col justify-center items-center text-center">
+
+      <h1 class="text-3xl font-bold mb-6">เมนูอาหาร</h1>
+
+      <div class="bg-white shadow-lg rounded-xl p-6 w-80">
+
+         <h2 class="text-xl font-bold">ข้าวมันไก่</h2>
+         <p class="mt-2 text-slate-600">ราคา 50 บาท</p>
+
+         <hr class="my-4">
+
+         <h2 class="text-xl font-bold">น้ำเปล่า</h2>
+         <p class="mt-2 text-slate-600">ขวดละ 10 บาท</p>
+
+      </div>
+
+      <a href="/" class="mt-6 inline-block underline">
+         ← กลับหน้าแรก
+      </a>
+
+   </div>
+   `
 }
