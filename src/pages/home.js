@@ -1,6 +1,6 @@
 export function Homepage(){
 document.querySelector('#app').innerHTML = `
-<div class="min-h-screen flex flex-col justify-center items-center text-center">
+<div class="min-h-screen  justify-center items-center text-center">
 
   <h1 class="text-3xl font-bold">หน้าแรก</h1>
 
