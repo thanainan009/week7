@@ -8,10 +8,10 @@ document.querySelector('#app').innerHTML = `
     ยินดีต้อนรับสู่ร้าน นานวยข้าวมันไก่
   </p>
 
-   <a href="/"
+   <a href="/product"
   class="mt-6 inline-block rounded-lg
   bg-sky-700 px-6 py-3 text-white">
-    คลิก เพื่อกลับหน้าแรก!!!!
+    คลิก เพื่อไปที่หน้าเมนู!!!!
   </a>
 
 </div>
