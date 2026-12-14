@@ -4,25 +4,18 @@ export function Product(){
 
       <h1 class="text-3xl font-bold mb-6">เมนูอาหาร</h1>
 
-      <div class="bg-white shadow-lg rounded-xl p-6 w-80">
-
-        <div style="display: flex; justify-content: center; width: 100%;">
-
-    <div style="background: white; width: 280px; padding: 20px;
-                border-radius: 15px; text-align: center;">
-        <h3>ข้าวมันไก่</h3>
-        <p>ราคา 50 บาท</p>
-        <hr>
-        <h3>น้ำเปล่า</h3>
-        <p>ขวดละ 10 บาท</p>
-    </div>
-</div>
+         <h2 class="text-xl font-bold">ข้าวมันไก่</h2>
+         <p class="mt-2 text-slate-600">ราคา 50 บาท</p>
+         <hr class="my-4">
+         <h2 class="text-xl font-bold">น้ำเปล่า</h2>
+         <p class="mt-2 text-slate-600">ขวดละ 10 บาท</p>
       </div>
      <a href="/"
   class="mt-6 inline-block rounded-lg
   bg-sky-700 px-6 py-3 text-white">
     คลิก เพื่อกลับหน้าแรก!!!!
   </a>
+
    </div>
    `
 }
