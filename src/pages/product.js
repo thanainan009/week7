@@ -16,9 +16,11 @@ export function Product(){
 
       </div>
 
-      <a href="/" class="mt-6 inline-block underline">
-         ← กลับหน้าแรก
-      </a>
+     <a href="/product"
+  class="mt-6 inline-block rounded-lg
+  bg-sky-700 px-6 py-3 text-white">
+    คลิก เพื่อกลับหน้าแรก!!!!
+  </a>
 
    </div>
    `
