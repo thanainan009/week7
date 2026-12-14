@@ -1,6 +1,6 @@
 export function Product(){
    document.querySelector('#app').innerHTML = `
-   <div class="min-h-screen flex flex-col justify-center items-center text-center">
+   <div class="min-h-screen justify-center items-center text-center">
 
       <h1 class="text-3xl font-bold mb-6">เมนูอาหาร</h1>
 
