@@ -11,11 +11,11 @@ function render(){
  if(path=='/'){
     Homepage()
   }else if(path == '/product'){
-    Product()
+    product()
   }else if(path == '/cart'){
-    Cart()
+    cart()
   }else if(path == '/admin'){
-    Addmin()
+    admin()
   }
   else{
   document.querySelector('#app').innerHTML = '<h1>ไม่พบหน้า</h1>'
