@@ -9,10 +9,10 @@ document.querySelector('#app').innerHTML = `
   </p>
 
 </div>
-<a href="/profile"
-class="mt-6 inline-block rounded-lg
-bg-sky-700 px-6 py-3 text-white">
-ไปหน้าโปรไฟล์
-</a>
+ <a href="/"
+  class="mt-6 inline-block rounded-lg
+  bg-sky-700 px-6 py-3 text-white">
+    คลิก เพื่อกลับหน้าแรก!!!!
+  </a>
 `
 }
